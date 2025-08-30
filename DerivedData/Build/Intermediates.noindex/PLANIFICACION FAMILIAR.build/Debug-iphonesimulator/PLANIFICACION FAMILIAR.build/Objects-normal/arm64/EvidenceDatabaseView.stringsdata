@@ -1,0 +1,48 @@
+{
+  "source": "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/PLANIFICACION FAMILIAR/EvidenceDatabaseView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Base de Evidencia",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cerrar",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 94
+        }
+      },
+      {
+        "comment": "",
+        "key": "Evidencia:",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 161
+        }
+      },
+      {
+        "comment": "",
+        "key": "Recomendación:",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 171
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cita Completa:",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 182
+        }
+      }
+    ]
+  },
+  "version": 1
+}

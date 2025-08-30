@@ -1,0 +1,75 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "80cf2c68942061b7fca3243cf86d8fd865472d7141db665cbee8b311d968472c"
+    }
+  ],
+  "containerPath" : "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/PLANIFICACION FAMILIAR.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "platform" : "iphonesimulator",
+      "sdk" : "iphonesimulator18.5",
+      "sdkVariant" : "iphonesimulator",
+      "supportedArchitectures" : [
+        "arm64",
+        "x86_64"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/DerivedData/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/DerivedData/Build/Products",
+      "derivedDataPath" : "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/DerivedData/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/DerivedData/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ASSETCATALOG_FILTER_FOR_DEVICE_MODEL" : "iPhone17,3",
+          "ASSETCATALOG_FILTER_FOR_DEVICE_OS_VERSION" : "18.6",
+          "ASSETCATALOG_FILTER_FOR_THINNING_DEVICE_CONFIGURATION" : "iPhone17,3",
+          "BUILD_ACTIVE_RESOURCES_ONLY" : "YES",
+          "CLANG_COVERAGE_MAPPING" : "YES",
+          "CLANG_PROFILE_DATA_DIRECTORY" : "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/DerivedData/Build/ProfileData",
+          "COLOR_DIAGNOSTICS" : "YES",
+          "diagnostic_message_length" : "71",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES",
+          "TARGET_DEVICE_IDENTIFIER" : "C8866564-77F0-4405-B825-8040372F9CC3",
+          "TARGET_DEVICE_MODEL" : "iPhone17,3",
+          "TARGET_DEVICE_OS_VERSION" : "18.6",
+          "TARGET_DEVICE_PLATFORM_NAME" : "iphonesimulator"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

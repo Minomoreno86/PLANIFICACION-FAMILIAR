@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accessibility.mec.category</key>
+	<string>Categoría de elegibilidad médica %@</string>
+	<key>accessibility.recommendation.strength</key>
+	<string>Fuerza de recomendación: %@</string>
+	<key>app.name</key>
+	<string>Gynevia</string>
+	<key>app.tagline</key>
+	<string>Planificación familiar basada en evidencia</string>
+	<key>button.emergency.contact</key>
+	<string>Contactar Emergencias</string>
+	<key>button.help</key>
+	<string>Ayuda</string>
+	<key>disclaimer.medical.content</key>
+	<string>Esta aplicación proporciona información educativa sobre métodos anticonceptivos basada en evidencia médica actual. La información NO sustituye la consulta médica profesional. Consulte siempre con un profesional de la salud antes de tomar decisiones sobre anticonceptivos.</string>
+	<key>disclaimer.medical.title</key>
+	<string>Información Médica Importante</string>
+	<key>mec.category.1</key>
+	<string>Sin restricción</string>
+	<key>mec.category.2</key>
+	<string>Ventajas &gt; Riesgos</string>
+	<key>mec.category.3</key>
+	<string>Riesgos &gt; Ventajas</string>
+	<key>mec.category.4</key>
+	<string>Contraindicado</string>
+	<key>method.coc.1stgen</key>
+	<string>AOC 1ª Generación</string>
+	<key>method.implant</key>
+	<string>Implante</string>
+	<key>method.lng.iud</key>
+	<string>DIU Hormonal</string>
+	<key>onboarding.privacy.content</key>
+	<string>Toda tu información permanece en tu dispositivo. No recopilamos ni compartimos datos de salud personal.</string>
+	<key>onboarding.privacy.title</key>
+	<string>Tu Privacidad es Importante</string>
+	<key>onboarding.welcome.title</key>
+	<string>Bienvenida a Gynevia</string>
+	<key>profile.age.label</key>
+	<string>Edad</string>
+	<key>profile.height.label</key>
+	<string>Altura (cm)</string>
+	<key>profile.smoker.label</key>
+	<string>¿Fumas?</string>
+	<key>profile.weight.label</key>
+	<string>Peso (kg)</string>
+	<key>tab.evidence</key>
+	<string>Evidencia</string>
+	<key>tab.home</key>
+	<string>Inicio</string>
+	<key>tab.profile</key>
+	<string>Perfil</string>
+	<key>tab.recommendations</key>
+	<string>Recomendaciones</string>
+	<key>tab.settings</key>
+	<string>Ajustes</string>
+</dict>
+</plist>

@@ -1,0 +1,264 @@
+{
+  "source": "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/PLANIFICACION FAMILIAR/EnhancedMedicalEvaluationView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Evaluación MEC",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 163
+        }
+      },
+      {
+        "comment": "",
+        "key": "Información Básica",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Factores de Riesgo Cardiovascular",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 103
+        }
+      },
+      {
+        "comment": "",
+        "key": "Historia Reproductiva",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 114
+        }
+      },
+      {
+        "comment": "",
+        "key": "Otras Condiciones Médicas",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 135
+        }
+      },
+      {
+        "comment": "",
+        "key": "Esta herramienta está basada en los Criterios Médicos de Elegibilidad (MEC) de la OMS y es SOLO para apoyo clínico. NO reemplaza:",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "SIEMPRE consulte con un profesional de salud calificado.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 62
+        }
+      },
+      {
+        "comment": "",
+        "key": "AVISO MÉDICO IMPORTANTE",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 42
+        }
+      },
+      {
+        "comment": "",
+        "key": "✕",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "• El juicio clínico profesional",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 55
+        }
+      },
+      {
+        "comment": "",
+        "key": "• La evaluación médica completa",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 56
+        }
+      },
+      {
+        "comment": "",
+        "key": "• La historia clínica detallada",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 57
+        }
+      },
+      {
+        "comment": "",
+        "key": "• El examen físico",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 58
+        }
+      },
+      {
+        "comment": "",
+        "key": "Evaluación MEC (Criterios Médicos de Elegibilidad)",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 78
+        }
+      },
+      {
+        "comment": "",
+        "key": "Basado en WHO MEC 2015, CDC US MEC 2016, ACOG Guidelines",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Edad:",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Años",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 93
+        }
+      },
+      {
+        "comment": "",
+        "key": "Fumadora (≥15 cigarrillos/día)",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 105
+        }
+      },
+      {
+        "comment": "",
+        "key": "Migraña con aura",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 106
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hipertensión no controlada (≥160/100)",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 107
+        }
+      },
+      {
+        "comment": "",
+        "key": "Diabetes con complicaciones vasculares",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 108
+        }
+      },
+      {
+        "comment": "",
+        "key": "Historia de tromboembolismo venoso",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 109
+        }
+      },
+      {
+        "comment": "",
+        "key": "Postparto",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 116
+        }
+      },
+      {
+        "comment": "",
+        "key": "Lactancia materna activa",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 130
+        }
+      },
+      {
+        "comment": "",
+        "key": "Días postparto:",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 120
+        }
+      },
+      {
+        "comment": "",
+        "key": "Días",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 122
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enfermedad hepática activa",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 137
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cáncer hormono-dependiente actual",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 138
+        }
+      },
+      {
+        "comment": "",
+        "key": "Evaluando criterios MEC...",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Generar Evaluación MEC con Referencias",
+        "location": {
+          "startingColumn": 80,
+          "startingLine": 149
+        }
+      },
+      {
+        "comment": "",
+        "key": "Evaluación MEC Completa",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 434
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cerrar",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 440
+        }
+      }
+    ]
+  },
+  "version": 1
+}

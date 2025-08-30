@@ -1,0 +1,192 @@
+{
+  "source": "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/PLANIFICACION FAMILIAR/WHOComprehensiveMedicalEvaluationView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "WHO MEC Evaluation",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "Información Básica",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "Factores de Riesgo",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 71
+        }
+      },
+      {
+        "comment": "",
+        "key": "Evaluación Integral WHO MEC",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "Criterios Médicos de Elegibilidad para Uso de Anticonceptivos",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 40
+        }
+      },
+      {
+        "comment": "",
+        "key": "Basado en WHO MEC 2015",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 44
+        }
+      },
+      {
+        "comment": "",
+        "key": "Edad (años):",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 53
+        }
+      },
+      {
+        "comment": "",
+        "key": "Edad",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 55
+        }
+      },
+      {
+        "comment": "",
+        "key": "Peso (kg):",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Peso",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "Hipertensión no controlada",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Migraña con aura",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "Fumadora",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "Historia de trombosis",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 76
+        }
+      },
+      {
+        "comment": "",
+        "key": "Evaluando...",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Generar Evaluación WHO MEC",
+        "location": {
+          "startingColumn": 66,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Esta herramienta implementa los Criterios Médicos de Elegibilidad (MEC) de la OMS.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 144
+        }
+      },
+      {
+        "comment": "",
+        "key": "DISCLAIMER MÉDICO WHO",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 135
+        }
+      },
+      {
+        "comment": "",
+        "key": "✕",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 139
+        }
+      },
+      {
+        "comment": "",
+        "key": "IMPORTANTE: Esta evaluación es SOLO para apoyo clínico.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 148
+        }
+      },
+      {
+        "comment": "",
+        "key": "• No reemplaza el juicio clínico profesional",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 150
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Requiere historia clínica completa",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 151
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Consulte siempre con un profesional calificado",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 152
+        }
+      }
+    ]
+  },
+  "version": 1
+}

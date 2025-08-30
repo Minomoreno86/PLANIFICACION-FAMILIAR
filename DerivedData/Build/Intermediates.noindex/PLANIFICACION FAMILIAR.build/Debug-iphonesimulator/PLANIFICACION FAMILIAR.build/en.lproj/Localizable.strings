@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accessibility.mec.category</key>
+	<string>Medical eligibility category %@</string>
+	<key>accessibility.recommendation.strength</key>
+	<string>Recommendation strength: %@</string>
+	<key>app.name</key>
+	<string>Gynevia</string>
+	<key>app.tagline</key>
+	<string>Evidence-based Family Planning</string>
+	<key>button.emergency.contact</key>
+	<string>Emergency Contact</string>
+	<key>button.help</key>
+	<string>Help</string>
+	<key>disclaimer.medical.content</key>
+	<string>This app provides educational information about contraceptive methods based on current medical evidence. The information does NOT replace professional medical consultation. Always consult with a healthcare professional before making decisions about contraceptives.</string>
+	<key>disclaimer.medical.title</key>
+	<string>Important Medical Information</string>
+	<key>mec.category.1</key>
+	<string>No restriction</string>
+	<key>mec.category.2</key>
+	<string>Advantages &gt; Risks</string>
+	<key>mec.category.3</key>
+	<string>Risks &gt; Advantages</string>
+	<key>mec.category.4</key>
+	<string>Contraindicated</string>
+	<key>method.coc.1stgen</key>
+	<string>Combined Pill 1st Gen</string>
+	<key>method.implant</key>
+	<string>Contraceptive Implant</string>
+	<key>method.lng.iud</key>
+	<string>Hormonal IUD</string>
+	<key>onboarding.privacy.content</key>
+	<string>All your information stays on your device. We don't collect or share any personal health data.</string>
+	<key>onboarding.privacy.title</key>
+	<string>Your Privacy Matters</string>
+	<key>onboarding.welcome.title</key>
+	<string>Welcome to Gynevia</string>
+	<key>profile.age.label</key>
+	<string>Age</string>
+	<key>profile.height.label</key>
+	<string>Height (cm)</string>
+	<key>profile.smoker.label</key>
+	<string>Do you smoke?</string>
+	<key>profile.weight.label</key>
+	<string>Weight (kg)</string>
+	<key>tab.evidence</key>
+	<string>Evidence</string>
+	<key>tab.home</key>
+	<string>Home</string>
+	<key>tab.profile</key>
+	<string>Profile</string>
+	<key>tab.recommendations</key>
+	<string>Recommendations</string>
+	<key>tab.settings</key>
+	<string>Settings</string>
+</dict>
+</plist>

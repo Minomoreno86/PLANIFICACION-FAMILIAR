@@ -1,0 +1,496 @@
+{
+  "source": "/Users/jorgevasquez/Desktop/MisProyectos/PLANIFICACION FAMILIAR/PLANIFICACION FAMILIAR/PatientCounselingView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Consejería WHO",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 58
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cerrar",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 61
+        }
+      },
+      {
+        "comment": "",
+        "key": "Esta consejería está basada en las mejores prácticas de la OMS para proporcionar información completa, precisa y comprensible sobre opciones anticonceptivas.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 88
+        }
+      },
+      {
+        "comment": "",
+        "key": "Consejería en Planificación Familiar",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 79
+        }
+      },
+      {
+        "comment": "",
+        "key": "Según WHO Family Planning Handbook 2022",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 82
+        }
+      },
+      {
+        "comment": "",
+        "key": "Selección de Método",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 102
+        }
+      },
+      {
+        "comment": "",
+        "key": "Métodos Recomendados Para Usted",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 109
+        }
+      },
+      {
+        "comment": "",
+        "key": "Criterios de Selección WHO",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 133
+        }
+      },
+      {
+        "comment": "",
+        "key": "Se requiere evaluación médica adicional para determinar métodos seguros.",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 111
+        }
+      },
+      {
+        "comment": "",
+        "key": "Eficacia: %@",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Preferencias personales y estilo de vida",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 135
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Condiciones médicas y historial",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 136
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Eficacia deseada del método",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 137
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Duración deseada de anticoncepción",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 138
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Reversibilidad",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 139
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Costo y disponibilidad",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 140
+        }
+      },
+      {
+        "comment": "",
+        "key": "Beneficios y Riesgos",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 156
+        }
+      },
+      {
+        "comment": "",
+        "key": "Beneficios de Salud",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 163
+        }
+      },
+      {
+        "comment": "",
+        "key": "Consideraciones de Riesgo Personalizadas",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 173
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Prevención de embarazos no deseados",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 165
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Reducción de mortalidad materna",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 166
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Espaciamiento saludable de embarazos",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 167
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Beneficios no anticonceptivos específicos del método",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 168
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Mejora en calidad de vida y autonomía",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 169
+        }
+      },
+      {
+        "comment": "",
+        "key": "⚠️ Tabaquismo: Aumenta riesgo cardiovascular con métodos hormonales combinados",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 176
+        }
+      },
+      {
+        "comment": "",
+        "key": "⚠️ Obesidad: Puede afectar eficacia de algunos métodos",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 181
+        }
+      },
+      {
+        "comment": "",
+        "key": "❌ Hipertensión: Contraindicación para métodos con estrógeno",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 186
+        }
+      },
+      {
+        "comment": "",
+        "key": "✅ Riesgos son mínimos con métodos apropiados según WHO MEC",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 190
+        }
+      },
+      {
+        "comment": "",
+        "key": "Instrucciones de Uso",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 206
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Inserción por profesional capacitado",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 217
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Verificar hilos mensualmente",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 218
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Duración: 10-12 años",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 219
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Remoción cuando lo desee",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 220
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Tomar diariamente a la misma hora",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 223
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Iniciar el primer día de menstruación",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 224
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Si olvida: tomar lo antes posible",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 225
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Método de respaldo si >12h de retraso",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 226
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Inserción subdérmica en brazo",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 229
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Eficacia inmediata si se inserta días 1-5 del ciclo",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 230
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Duración: 3 años",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 231
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Cambios menstruales son normales",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 232
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Consultar guía específica del método",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 235
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Uso consistente y correcto esencial",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 236
+        }
+      },
+      {
+        "comment": "",
+        "key": "Emergencia y Seguimiento",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 251
+        }
+      },
+      {
+        "comment": "",
+        "key": "Signos de Alarma - Buscar Atención Inmediata",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 258
+        }
+      },
+      {
+        "comment": "",
+        "key": "Contactos de Emergencia",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 278
+        }
+      },
+      {
+        "comment": "",
+        "key": "Programa de Seguimiento",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 287
+        }
+      },
+      {
+        "comment": "",
+        "key": "🚨 DOLOR TORÁCICO INTENSO",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 260
+        }
+      },
+      {
+        "comment": "",
+        "key": "🚨 DIFICULTAD RESPIRATORIA SEVERA",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 263
+        }
+      },
+      {
+        "comment": "",
+        "key": "🚨 CEFALEA INTENSA NUEVA",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 266
+        }
+      },
+      {
+        "comment": "",
+        "key": "🚨 ALTERACIONES VISUALES",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 269
+        }
+      },
+      {
+        "comment": "",
+        "key": "🚨 DOLOR ABDOMINAL SEVERO",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 272
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Servicios de emergencia: 911",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 280
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Centro de salud reproductiva",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 281
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Línea directa planificación familiar",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 282
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Médico de cabecera o ginecólogo",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 283
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Primera consulta: 1-3 meses",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 289
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Seguimiento rutinario: 6-12 meses",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 290
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Consulta ante efectos adversos",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 291
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Reevaluación ante cambios médicos",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 292
+        }
+      },
+      {
+        "comment": "",
+        "key": "• Renovación o cambio de método",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 293
+        }
+      }
+    ]
+  },
+  "version": 1
+}

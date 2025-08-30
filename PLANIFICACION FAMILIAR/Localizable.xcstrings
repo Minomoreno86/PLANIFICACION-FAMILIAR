@@ -1,0 +1,1548 @@
+{
+  "sourceLanguage" : "es",
+  "strings" : {
+    "" : {
+
+    },
+    "... +%lld más" : {
+
+    },
+    "%@ - %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ - %2$@"
+          }
+        }
+      }
+    },
+    "%@ (%@)" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ (%2$@)"
+          }
+        }
+      }
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
+    },
+    "%lld años" : {
+
+    },
+    "• %@" : {
+
+    },
+    "• 1 mes después del inicio" : {
+
+    },
+    "• 1-3 meses después del inicio" : {
+
+    },
+    "• 3-6 meses después del inicio" : {
+
+    },
+    "• ACOG Practice Bulletin 206 (2023)" : {
+
+    },
+    "• Basado en WHO MEC 2015" : {
+
+    },
+    "• Beneficios no anticonceptivos específicos del método" : {
+
+    },
+    "• Cambios menstruales son normales" : {
+
+    },
+    "• CDC MEC 2023" : {
+
+    },
+    "• Centro de salud reproductiva" : {
+
+    },
+    "• Condiciones médicas y historial" : {
+
+    },
+    "• Consulta ante efectos adversos" : {
+
+    },
+    "• Consultar guía específica del método" : {
+
+    },
+    "• Consulte siempre con un profesional calificado" : {
+
+    },
+    "• Costo y disponibilidad" : {
+
+    },
+    "• Duración deseada de anticoncepción" : {
+
+    },
+    "• Duración: 3 años" : {
+
+    },
+    "• Duración: 10-12 años" : {
+
+    },
+    "• Eficacia deseada del método" : {
+
+    },
+    "• Eficacia inmediata si se inserta días 1-5 del ciclo" : {
+
+    },
+    "• El examen físico" : {
+
+    },
+    "• El juicio clínico profesional" : {
+
+    },
+    "• Espaciamiento saludable de embarazos" : {
+
+    },
+    "• Evaluación de satisfacción y efectos adversos" : {
+
+    },
+    "• Evaluación médica especializada" : {
+
+    },
+    "• FIGO Guidelines 2023" : {
+
+    },
+    "• Iniciar el primer día de menstruación" : {
+
+    },
+    "• Inserción por profesional capacitado" : {
+
+    },
+    "• Inserción subdérmica en brazo" : {
+
+    },
+    "• La evaluación médica completa" : {
+
+    },
+    "• La historia clínica detallada" : {
+
+    },
+    "• Línea directa planificación familiar" : {
+
+    },
+    "• Médico de cabecera o ginecólogo" : {
+
+    },
+    "• Mejora en calidad de vida y autonomía" : {
+
+    },
+    "• Método de respaldo si >12h de retraso" : {
+
+    },
+    "• Monitoreo de condiciones de precaución" : {
+
+    },
+    "• NO APLICABLE - Método contraindicado" : {
+
+    },
+    "• No reemplaza el juicio clínico profesional" : {
+
+    },
+    "• No reemplaza la consulta médica profesional" : {
+
+    },
+    "• Preferencias personales y estilo de vida" : {
+
+    },
+    "• Prevención de embarazos no deseados" : {
+
+    },
+    "• Primera consulta: 1-3 meses" : {
+
+    },
+    "• Reducción de mortalidad materna" : {
+
+    },
+    "• Reevaluación ante cambios médicos" : {
+
+    },
+    "• Remoción cuando lo desee" : {
+
+    },
+    "• Renovación o cambio de método" : {
+
+    },
+    "• Requiere historia clínica completa" : {
+
+    },
+    "• Reversibilidad" : {
+
+    },
+    "• Seguimiento rutinario: 6-12 meses" : {
+
+    },
+    "• Servicios de emergencia: 911" : {
+
+    },
+    "• Si olvida: tomar lo antes posible" : {
+
+    },
+    "• Siempre consulte con un profesional de salud calificado" : {
+
+    },
+    "• Tomar diariamente a la misma hora" : {
+
+    },
+    "• Uso consistente y correcto esencial" : {
+
+    },
+    "• Verificar hilos mensualmente" : {
+
+    },
+    "• WHO MEC 2024 (7ª Edición)" : {
+
+    },
+    "⚠️ Esta evaluación es solo para apoyo clínico" : {
+
+    },
+    "⚠️ Guía histórica - Para referencia únicamente" : {
+
+    },
+    "⚠️ Obesidad: Puede afectar eficacia de algunos métodos" : {
+
+    },
+    "⚠️ PRECAUCIONES (%lld)" : {
+
+    },
+    "⚠️ Tabaquismo: Aumenta riesgo cardiovascular con métodos hormonales combinados" : {
+
+    },
+    "✅ CONDICIONES FAVORABLES (%lld)" : {
+
+    },
+    "✅ Riesgos son mínimos con métodos apropiados según WHO MEC" : {
+
+    },
+    "✕" : {
+
+    },
+    "❌ CONTRAINDICACIONES (%lld)" : {
+
+    },
+    "❌ Hipertensión: Contraindicación para métodos con estrógeno" : {
+
+    },
+    "❌ IMPORTANTE: Los siguientes métodos están contraindicados según WHO MEC 2015" : {
+
+    },
+    "❌ IMPORTANTE: Sección temporalmente simplificada" : {
+
+    },
+    "🔄 Sistema Actualizado" : {
+
+    },
+    "🚨 ALTERACIONES VISUALES" : {
+
+    },
+    "🚨 CEFALEA INTENSA NUEVA" : {
+
+    },
+    "🚨 DIFICULTAD RESPIRATORIA SEVERA" : {
+
+    },
+    "🚨 DOLOR ABDOMINAL SEVERO" : {
+
+    },
+    "🚨 DOLOR TORÁCICO INTENSO" : {
+
+    },
+    "2024" : {
+
+    },
+    "Abortos Espontáneos:" : {
+
+    },
+    "Abortos Inducidos:" : {
+
+    },
+    "accessibility.mec.category" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Medical eligibility category %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Categoría de elegibilidad médica %@"
+          }
+        }
+      }
+    },
+    "accessibility.recommendation.strength" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommendation strength: %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fuerza de recomendación: %@"
+          }
+        }
+      }
+    },
+    "Acciones Rápidas" : {
+
+    },
+    "Agregar Alergia" : {
+
+    },
+    "Agregar Anticonceptivo Previo" : {
+
+    },
+    "Agregar Cirugía" : {
+
+    },
+    "Agregar Medicamento" : {
+
+    },
+    "Alcohol" : {
+
+    },
+    "Alergias" : {
+
+    },
+    "Altura" : {
+
+    },
+    "Altura (cm):" : {
+
+    },
+    "Año más reciente:" : {
+
+    },
+    "Años" : {
+
+    },
+    "Anterior" : {
+
+    },
+    "Anticonceptivo Actual:" : {
+
+    },
+    "Anticonceptivo Previo" : {
+
+    },
+    "app.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gynevia"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gynevia"
+          }
+        }
+      }
+    },
+    "app.tagline" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evidence-based Family Planning"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Planificación familiar basada en evidencia"
+          }
+        }
+      }
+    },
+    "AVISO MÉDICO IMPORTANTE" : {
+
+    },
+    "Basado en %@" : {
+
+    },
+    "Basado en evidencia médica de alta calidad" : {
+
+    },
+    "Basado en WHO MEC 2015, CDC US MEC 2016, ACOG Guidelines" : {
+
+    },
+    "Base de Evidencia" : {
+
+    },
+    "Beneficios de Salud" : {
+
+    },
+    "Beneficios y Riesgos" : {
+
+    },
+    "button.emergency.contact" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emergency Contact"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contactar Emergencias"
+          }
+        }
+      }
+    },
+    "button.help" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Help"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayuda"
+          }
+        }
+      }
+    },
+    "Calidad de Evidencia" : {
+
+    },
+    "Cancelar" : {
+
+    },
+    "Cáncer de mama" : {
+
+    },
+    "Cáncer de mama en familia" : {
+
+    },
+    "Cáncer de ovario en familia" : {
+
+    },
+    "Cáncer hormono-dependiente actual" : {
+
+    },
+    "Características del método:" : {
+
+    },
+    "Categoría" : {
+
+    },
+    "Categoría: %@" : {
+
+    },
+    "Cerrar" : {
+
+    },
+    "Cesáreas:" : {
+
+    },
+    "Ciclo Menstrual" : {
+
+    },
+    "Cirujano" : {
+
+    },
+    "Cita Completa:" : {
+
+    },
+    "Complicaciones (opcional)" : {
+
+    },
+    "Condiciones Médicas" : {
+
+    },
+    "Condiciones médicas activas (%lld):" : {
+
+    },
+    "Condiciones médicas: %lld" : {
+
+    },
+    "Consejería del Método" : {
+
+    },
+    "Consejería en Planificación Familiar" : {
+
+    },
+    "Consejería Personalizada" : {
+
+    },
+    "Consejería WHO" : {
+
+    },
+    "Consideraciones Clínicas" : {
+
+    },
+    "Consideraciones de Riesgo Personalizadas" : {
+
+    },
+    "Consumo de Alcohol:" : {
+
+    },
+    "Contactos de Emergencia" : {
+
+    },
+    "Contraindicados" : {
+
+    },
+    "Corto plazo" : {
+
+    },
+    "Criterios de Selección WHO" : {
+
+    },
+    "Criterios Médicos de Elegibilidad - 7ª Edición" : {
+
+    },
+    "Criterios Médicos de Elegibilidad para Uso de Anticonceptivos" : {
+
+    },
+    "Dashboard" : {
+
+    },
+    "Dashboard de Pacientes" : {
+
+    },
+    "Depresión" : {
+
+    },
+    "Depresión en familia" : {
+
+    },
+    "Diabetes" : {
+
+    },
+    "Diabetes con complicaciones vasculares" : {
+
+    },
+    "Diabetes en familia" : {
+
+    },
+    "Días" : {
+
+    },
+    "Días postparto:" : {
+
+    },
+    "DISCLAIMER MÉDICO WHO" : {
+
+    },
+    "disclaimer.medical.content" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This app provides educational information about contraceptive methods based on current medical evidence. The information does NOT replace professional medical consultation. Always consult with a healthcare professional before making decisions about contraceptives."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esta aplicación proporciona información educativa sobre métodos anticonceptivos basada en evidencia médica actual. La información NO sustituye la consulta médica profesional. Consulte siempre con un profesional de la salud antes de tomar decisiones sobre anticonceptivos."
+          }
+        }
+      }
+    },
+    "disclaimer.medical.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Important Medical Information"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Información Médica Importante"
+          }
+        }
+      }
+    },
+    "Discutir con la paciente:" : {
+
+    },
+    "Dismenorrea (dolor menstrual)" : {
+
+    },
+    "DIU de cobre" : {
+
+    },
+    "Dosis" : {
+
+    },
+    "Duración de Uso:" : {
+
+    },
+    "Duración del Ciclo:" : {
+
+    },
+    "Edad" : {
+
+    },
+    "Edad (años):" : {
+
+    },
+    "Edad:" : {
+
+    },
+    "Edad: %lld años" : {
+
+    },
+    "Edad: 25 años" : {
+
+    },
+    "Efectividad" : {
+
+    },
+    "Eficacia: %@" : {
+
+    },
+    "Ejercicio" : {
+
+    },
+    "Embarazos Ectópicos:" : {
+
+    },
+    "Emergencia y Seguimiento" : {
+
+    },
+    "Endometriosis" : {
+
+    },
+    "Enfermedad cardiovascular" : {
+
+    },
+    "Enfermedad cardiovascular en familia" : {
+
+    },
+    "Enfermedad hepática" : {
+
+    },
+    "Enfermedad hepática activa" : {
+
+    },
+    "Enfermedad tiroidea" : {
+
+    },
+    "Enfermedad tiroidea en familia" : {
+
+    },
+    "Epilepsia" : {
+
+    },
+    "Esta consejería está basada en las mejores prácticas de la OMS para proporcionar información completa, precisa y comprensible sobre opciones anticonceptivas." : {
+
+    },
+    "Esta herramienta está basada en los Criterios Médicos de Elegibilidad (MEC) de la OMS y es SOLO para apoyo clínico. NO reemplaza:" : {
+
+    },
+    "Esta herramienta implementa los Criterios Médicos de Elegibilidad (MEC) de la OMS." : {
+
+    },
+    "Estadísticas" : {
+
+    },
+    "Estadísticas del Sistema" : {
+
+    },
+    "Esto asegura que las evaluaciones MEC estén basadas en la evidencia médica más actualizada disponible." : {
+
+    },
+    "Estrés" : {
+
+    },
+    "Evaluación basada en criterios médicos de elegibilidad" : {
+
+    },
+    "Evaluación completa WHO MEC realizada para paciente de %lld años." : {
+
+    },
+    "Evaluación Integral WHO MEC" : {
+
+    },
+    "Evaluación MEC" : {
+
+    },
+    "Evaluación MEC (Criterios Médicos de Elegibilidad)" : {
+
+    },
+    "Evaluación MEC Completa" : {
+
+    },
+    "Evaluación Rápida MEC" : {
+
+    },
+    "Evaluación WHO MEC" : {
+
+    },
+    "Evaluación WHO MEC Detallada" : {
+
+    },
+    "Evaluaciones Recientes" : {
+
+    },
+    "Evaluado el %@" : {
+
+    },
+    "Evaluando criterios MEC..." : {
+
+    },
+    "Evaluando..." : {
+
+    },
+    "Evaluar MEC" : {
+
+    },
+    "Evidencia Actualizada" : {
+
+    },
+    "Evidencia Científica" : {
+
+    },
+    "Evidencia de Alta Calidad (2023-2024)" : {
+
+    },
+    "Evidencia de alta calidad:" : {
+
+    },
+    "Evidencia médica más reciente para planificación familiar" : {
+
+    },
+    "Evidencia:" : {
+
+    },
+    "Exportar Reporte WHO MEC" : {
+
+    },
+    "Factores de Riesgo" : {
+
+    },
+    "Factores de Riesgo Cardiovascular" : {
+
+    },
+    "Factores de riesgo:" : {
+
+    },
+    "Fecha" : {
+
+    },
+    "Fecha de fin (opcional)" : {
+
+    },
+    "Fecha de inicio" : {
+
+    },
+    "Fecha de Nacimiento:" : {
+
+    },
+    "Fechas" : {
+
+    },
+    "Flujo" : {
+
+    },
+    "Flujo Menstrual:" : {
+
+    },
+    "Formulario Completo" : {
+
+    },
+    "Formulario de Paciente" : {
+
+    },
+    "Frecuencia" : {
+
+    },
+    "Frecuencia de Ejercicio:" : {
+
+    },
+    "Fuentes de evidencia:" : {
+
+    },
+    "Fumadora" : {
+
+    },
+    "Fumadora (≥15 cigarrillos/día)" : {
+
+    },
+    "Funcionalidades Principales" : {
+
+    },
+    "Generar Evaluación MEC con Referencias" : {
+
+    },
+    "Generar Evaluación WHO MEC" : {
+
+    },
+    "Gestión integral de evaluaciones MEC" : {
+
+    },
+    "Guardar" : {
+
+    },
+    "Guías Clínicas" : {
+
+    },
+    "Guías Clínicas Actualizadas" : {
+
+    },
+    "Guías Históricas (Para Referencia)" : {
+
+    },
+    "Guías Principales (2023-2024)" : {
+
+    },
+    "GYNEVIA" : {
+
+    },
+    "Gynevia - Sistema de Planificación Familiar" : {
+
+    },
+    "Gynevia ahora utiliza las guías clínicas más recientes disponibles:" : {
+
+    },
+    "Hipertensión en familia" : {
+
+    },
+    "Hipertensión no controlada" : {
+
+    },
+    "Hipertensión no controlada (≥160/100)" : {
+
+    },
+    "Historia Anticonceptiva" : {
+
+    },
+    "Historia de Embarazos" : {
+
+    },
+    "Historia de tromboembolismo venoso" : {
+
+    },
+    "Historia de trombosis" : {
+
+    },
+    "Historia Familiar" : {
+
+    },
+    "Historia Quirúrgica" : {
+
+    },
+    "Historia Reproductiva" : {
+
+    },
+    "Historia Social" : {
+
+    },
+    "Historial" : {
+
+    },
+    "Historial de Evaluaciones" : {
+
+    },
+    "Hormonal" : {
+
+    },
+    "Hospital" : {
+
+    },
+    "Hospital: %@" : {
+
+    },
+    "IMC:" : {
+
+    },
+    "IMC: %@" : {
+
+    },
+    "Importante" : {
+
+    },
+    "IMPORTANTE: Esta evaluación es SOLO para apoyo clínico." : {
+
+    },
+    "Información Adicional" : {
+
+    },
+    "Información Básica" : {
+
+    },
+    "Información de la Cirugía" : {
+
+    },
+    "Información del Anticonceptivo" : {
+
+    },
+    "Información del Medicamento" : {
+
+    },
+    "Información Esencial" : {
+
+    },
+    "Instrucciones de Seguimiento" : {
+
+    },
+    "Instrucciones de Uso" : {
+
+    },
+    "Interacciones de Medicamentos" : {
+
+    },
+    "Lactancia materna activa" : {
+
+    },
+    "Largo plazo" : {
+
+    },
+    "Marco de Decisión Clínica" : {
+
+    },
+    "MEC %lld" : {
+
+    },
+    "MEC %lld - CONTRAINDICADO" : {
+
+    },
+    "MEC %lld - PRECAUCIÓN" : {
+
+    },
+    "MEC 1-2" : {
+
+    },
+    "MEC 3" : {
+
+    },
+    "MEC 4" : {
+
+    },
+    "mec.category.1" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No restriction"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin restricción"
+          }
+        }
+      }
+    },
+    "mec.category.2" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Advantages > Risks"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ventajas > Riesgos"
+          }
+        }
+      }
+    },
+    "mec.category.3" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Risks > Advantages"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riesgos > Ventajas"
+          }
+        }
+      }
+    },
+    "mec.category.4" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contraindicated"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contraindicado"
+          }
+        }
+      }
+    },
+    "Medicamentos Actuales" : {
+
+    },
+    "Menorragia (sangrado abundante)" : {
+
+    },
+    "method.coc.1stgen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Combined Pill 1st Gen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AOC 1ª Generación"
+          }
+        }
+      }
+    },
+    "method.implant" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contraceptive Implant"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Implante"
+          }
+        }
+      }
+    },
+    "method.lng.iud" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hormonal IUD"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DIU Hormonal"
+          }
+        }
+      }
+    },
+    "Método actual" : {
+
+    },
+    "Métodos Contraindicados" : {
+
+    },
+    "Métodos que Requieren Precaución" : {
+
+    },
+    "Métodos Recomendados" : {
+
+    },
+    "Métodos Recomendados Para Usted" : {
+
+    },
+    "Migraña con aura" : {
+
+    },
+    "Migraña en familia" : {
+
+    },
+    "Miomas uterinos" : {
+
+    },
+    "Nivel de Estrés:" : {
+
+    },
+    "Nivel de evidencia: %@" : {
+
+    },
+    "Nivel de Riesgo:" : {
+
+    },
+    "No hormonal" : {
+
+    },
+    "No se detectaron interacciones significativas" : {
+
+    },
+    "Nombre de la cirugía" : {
+
+    },
+    "Nombre del medicamento" : {
+
+    },
+    "Nombre del método" : {
+
+    },
+    "Nota de Actualización" : {
+
+    },
+    "Nueva Cirugía" : {
+
+    },
+    "Nuevo Medicamento" : {
+
+    },
+    "Número" : {
+
+    },
+    "Obesidad" : {
+
+    },
+    "onboarding.privacy.content" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All your information stays on your device. We don't collect or share any personal health data."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toda tu información permanece en tu dispositivo. No recopilamos ni compartimos datos de salud personal."
+          }
+        }
+      }
+    },
+    "onboarding.privacy.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your Privacy Matters"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu Privacidad es Importante"
+          }
+        }
+      }
+    },
+    "onboarding.welcome.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Gynevia"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bienvenida a Gynevia"
+          }
+        }
+      }
+    },
+    "Otras Condiciones Médicas" : {
+
+    },
+    "Paciente %lld" : {
+
+    },
+    "Paciente: %lld años" : {
+
+    },
+    "Partos a Término:" : {
+
+    },
+    "Partos Pretérmino:" : {
+
+    },
+    "Peso" : {
+
+    },
+    "Peso (kg):" : {
+
+    },
+    "Planes" : {
+
+    },
+    "Planes de embarazo:" : {
+
+    },
+    "Planificación Familiar Basada en Evidencia" : {
+
+    },
+    "Postparto" : {
+
+    },
+    "Precaución" : {
+
+    },
+    "Preferencia" : {
+
+    },
+    "Preferencias Anticonceptivas" : {
+
+    },
+    "Prescrito por" : {
+
+    },
+    "Primera consulta de seguimiento:" : {
+
+    },
+    "Prioridad:" : {
+
+    },
+    "profile.age.label" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Age"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edad"
+          }
+        }
+      }
+    },
+    "profile.height.label" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Height (cm)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altura (cm)"
+          }
+        }
+      }
+    },
+    "profile.smoker.label" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do you smoke?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Fumas?"
+          }
+        }
+      }
+    },
+    "profile.weight.label" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weight (kg)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peso (kg)"
+          }
+        }
+      }
+    },
+    "Programa de Seguimiento" : {
+
+    },
+    "Puntos de Consejería Clínica" : {
+
+    },
+    "Razón de discontinuación" : {
+
+    },
+    "Razón del tratamiento" : {
+
+    },
+    "Razonamiento WHO MEC" : {
+
+    },
+    "Razones: %@" : {
+
+    },
+    "Recomendación:" : {
+
+    },
+    "Recomendación: %@" : {
+
+    },
+    "Recomendaciones:" : {
+
+    },
+    "Recomendados" : {
+
+    },
+    "Regularidad" : {
+
+    },
+    "Regularidad:" : {
+
+    },
+    "Requerimientos de Seguimiento" : {
+
+    },
+    "Resultados Completos" : {
+
+    },
+    "Resultados MEC" : {
+
+    },
+    "Resultados WHO MEC" : {
+
+    },
+    "Resumen Clínico WHO MEC" : {
+
+    },
+    "Resumen del Paciente" : {
+
+    },
+    "Revisiones sistemáticas:" : {
+
+    },
+    "Riesgo de Embarazo" : {
+
+    },
+    "Se requiere evaluación médica adicional para determinar métodos seguros." : {
+
+    },
+    "Sección temporalmente simplificada" : {
+
+    },
+    "Seguimiento de Rutina" : {
+
+    },
+    "Seguimiento Inicial" : {
+
+    },
+    "Según WHO Family Planning Handbook 2022" : {
+
+    },
+    "Seguro y Confiable" : {
+
+    },
+    "Selección de Método" : {
+
+    },
+    "SIEMPRE consulte con un profesional de salud calificado." : {
+
+    },
+    "Signos de Alarma - Buscar Atención Inmediata" : {
+
+    },
+    "Signos de Alarma para Consulta Inmediata" : {
+
+    },
+    "Siguiente" : {
+
+    },
+    "Síndrome de ovario poliquístico" : {
+
+    },
+    "Síntomas Menstruales" : {
+
+    },
+    "Sistema integral de evaluación MEC con guías clínicas actualizadas y evidencia médica de alta calidad" : {
+
+    },
+    "tab.evidence" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evidence"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Evidencia"
+          }
+        }
+      }
+    },
+    "tab.home" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inicio"
+          }
+        }
+      }
+    },
+    "tab.profile" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profile"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perfil"
+          }
+        }
+      }
+    },
+    "tab.recommendations" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommendations"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recomendaciones"
+          }
+        }
+      }
+    },
+    "tab.settings" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajustes"
+          }
+        }
+      }
+    },
+    "Tiempo de recuperación (opcional)" : {
+
+    },
+    "Tiempo de uso" : {
+
+    },
+    "Tipo de método preferido:" : {
+
+    },
+    "Total de Embarazos:" : {
+
+    },
+    "Trombosis en familia" : {
+
+    },
+    "Última actualización:" : {
+
+    },
+    "Última Menstruación:" : {
+
+    },
+    "Último Parto:" : {
+
+    },
+    "Uso de drogas" : {
+
+    },
+    "Ver Consejería Completa" : {
+
+    },
+    "Ver estudio" : {
+
+    },
+    "Ver fuente" : {
+
+    },
+    "Ver todas las guías" : {
+
+    },
+    "WHO MEC 2024" : {
+
+    },
+    "WHO MEC Evaluation" : {
+
+    }
+  },
+  "version" : "1.0"
+}
